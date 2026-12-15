@@ -1541,6 +1541,7 @@ ale miluju tě tak extrémně moc.`;
       monthPill.textContent = stop.mesic;
       stopTitleText.textContent = stop.zastavka;
       questionText.textContent = stop.otazka;
+      questionText.style.display = "block";
       answerInput.value = "";
       feedback.textContent = "";
       feedback.className = "feedback";
@@ -1556,6 +1557,7 @@ ale miluju tě tak extrémně moc.`;
 
     function unlockCurrentStop() {
       const isFinalStop = currentIndex === ZASTAVKY.length - 1;
+      questionText.style.display = "none";
       inputGroup.style.display = "none";
       hintBox.style.display = "none";
       skipBtn.style.display = "none";
